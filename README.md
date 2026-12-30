@@ -19,3 +19,5 @@ This project is used to manage student records.
 
 ## Objective
 To simplify the management of student information.
+## Login Module
+Student login functionality will be developed here.
